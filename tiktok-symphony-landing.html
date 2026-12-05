@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StoneSight AI - Premium Stone Visualization</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Inter&display=swap" rel="stylesheet">
+  <style>
+    :root { --primary: #2D3436; --secondary: #64FFDA; --accent: #FF6B6B; --light: #F7F9F9; --dark: #264653; }
+    * { box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: var(--light); color: var(--dark); margin: 0; padding: 0; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+    nav { background: var(--primary); padding: 1rem 2rem; position: fixed; width: 100%; top: 0; z-index: 100; }
+    .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .logo { color: var(--secondary); font-size: 1.5rem; text-decoration: none; font-family: 'Playfair Display', serif; }
+    .nav-links a { color: white; text-decoration: none; margin-left: 1.5rem; font-size: 0.9rem; transition: color 0.3s; }
+    .nav-links a:hover { color: var(--secondary); }
+    .hero { min-height: 100vh; background: linear-gradient(135deg, var(--primary) 0%, var(--dark) 100%); color: white; padding: 8rem 2rem 2rem; position: relative; }
+    .hero-container { max-width: 1200px; margin: 0 auto; text-align: center; }
+    .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; line-height: 1.1; }
+    .hero p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a class="logo" href="#">StoneSight AI</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#usecases">Use Cases</a>
+        <a href="#about">About</a>
+        <a href="#auth">Login</a>
+      </div>
+    </div>
+  </nav>
+  <section class="hero">
+    <div class="hero-container">
+      <h1>Transform Kitchen & Interior Spaces with Premium Stone Visualization</h1>
+      <p>StoneSight AI powered by NVIDIA NIM and Cosmos 3 delivers photorealistic image editing and cinematic 4K walkthroughs for kitchen and interior design professionals.</p>
+      <div>
+        <a href="#features" class="btn btn-primary">Get Started</a>
+        <a href "#auth" class="btn btn-secondary">Login / Register</a>
+      </div>
+    </div>
+  </section>
+  <section class="features" id="features">
+    <div class="container">
+      <h2>Powerful Features for Architectural Visualization</h2>
+      <div class="feature-cards">
+        <div class="feature-card"><h3>Photorealistic Image Editing</h3><p>Transform ordinary photos into stunning visualizations with NVIDIA-powered precision.</p></div>
+        <div class="feature-card"><h3>Cinematic 4K Walkthroughs</h3><p>Create immersive 4K video walkthroughs that let clients experience your designs.</p></div>
+        <div class="feature-card"><h3>Stone Collection Integration</h3><p>Apply stone textures, colors, and finishes with accurate lighting and material properties.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="usecases" id="usecases">
+    <div class="container">
+      <h2>How Professionals Use StoneSight AI</h2>
+      <div class="usecases-container">
+        <div class="usecase-card"><h3>Kitchen Designers</h3><p>Visualize different stone options for countertops, backsplashes, and islands in seconds.</p></div>
+        <div class="usecase-card"><h3>Interior Architects</h3><p>Integrate stone materials into full interior schemes and create consistent visual narratives.</p></div>
+        <div class="usecase-card"><h3>Real Estate Developers</h3><p>Showcase properties with stunning stone visualizations in marketing materials.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="container">
+      <h2>About StoneSight AI</h2>
+      <div class="about-grid">
+        <div><h3>Our Mission</h3><p>To revolutionize the way kitchen and interior designers visualize stone materials, making the design process faster and more intuitive.</p></div>
+        <div><h3>Key Capabilities</h3><ul><li>AI-powered stone texture and color application</li><li>Real-time photorealistic rendering</li><li>4K walkthrough generation</li><li>Multiple stone collection libraries</li><li>Custom material configuration</li></ul></div>
+      </div>
+    </div>
+  </section>
+  <section class="tiktok-api">
+    <div class="container">
+      <h3>TikTok Symphony API for Business Integration</h3>
+      <p>StoneSight AI plans to integrate with TikTok's Symphony API for Business to enable automated video generation of stone and interior visualizations for TikTok's platform. This integration will allow designers and marketers to automatically generate short-form video content showcasing stone visualizations, create dynamic before/after transformations for TikTok's format, reach wider audiences with engaging design content, and leverage TikTok's algorithm to showcase premium design work.</p>
+      <p>Our use case focuses on helping architectural and interior design professionals showcase their stone visualization work through TikTok's powerful video platform, driving awareness and engagement with potential clients in the design community.</p>
+    </div>
+  </section>
+  <section class="auth-section" id="auth">
+    <div class="container">
+      <h2>Login / Register</h2>
+      <div class="auth-tabs"><button class="auth-tab active" onclick="showTab('login')">Login</button><button class="auth-tab" onclick="showTab('register')">Register</button></div>
+      <form id="login-form" class="auth-form active" method="POST"><div class="form-group"><label>Email</label><input type="email" placeholder="Enter your email" required></div><div class="form-group"><label>Password</label><input type="password" placeholder="Enter your password" required></div><button type="submit" class="btn btn-primary w-100">Sign In</button><p class="text-center mt-2">Don't have an account? <a href="#" onclick="showTab('register')">Register</a></p></form>
+      <form id="register-form" class="auth-form" method="POST"><div class="form-group"><label>Name</label><input type="text" placeholder="Enter your name" required></div><div class="form-group"><label>Email</label><input type="email" placeholder="Enter your email" required></div><div class="form-group"><label>Password</label><input type="password" placeholder="Create a password" required></div><button type="submit" class="btn btn-primary w-100">Create Account</button><p class="text-center mt-2">Already have an account? <a href="#" onclick="showTab('login')">Login</a></p></form>
+    </div>
+  </section>
+  <footer>
+    <div class="container"><p>&copy; 2026 StoneSight AI. Premium stone visualization for architectural design.</p></div>
+  </footer>
+</body>
+</html>
